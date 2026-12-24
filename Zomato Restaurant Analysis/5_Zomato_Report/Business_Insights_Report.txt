@@ -1,0 +1,22 @@
+ZOMATO BUSINESS INSIGHTS REPORT
+
+EXECUTIVE SUMMARY
+The Zomato dataset contains 9,551 restaurants across 141 cities and 15 countries. The average rating of rated restaurants is 3.44. New Delhi has the highest restaurant count, while North Indian is the most popular cuisine. Online delivery is available at 25.66% of restaurants with known delivery status. The analysis provides insights into restaurant distribution, ratings, cuisines, pricing and delivery services.
+
+KEY BUSINESS INSIGHTS
+- Total restaurants in dataset: 9,551.
+- The dataset covers 141 cities and 15 countries.
+- Average rating of rated restaurants is 3.44.
+- 25.66% of restaurants with known delivery status offer online delivery.
+- New Delhi has the highest number of restaurant records.
+- North Indian is the most popular cuisine.
+- Toit has the highest customer votes.
+- Average customer votes per restaurant: 156.91.
+- Average cost for two in India: 624.02.
+
+BUSINESS RECOMMENDATIONS
+- Focus on cities with high restaurant concentration.
+- Study highly rated restaurants to understand customer preferences.
+- Improve online delivery availability where demand is strong.
+- Promote popular cuisines and explore less represented cuisine categories.
+- Use customer votes and ratings to identify restaurants with strong engagement.
